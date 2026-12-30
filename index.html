@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Afinador de guitarra</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@500;700&family=Yellowtail&display=swap">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <main class="ampli">
+    <h1>Afinador - Ezequiel Piseri</h1>
+
+    <div class="medidor">
+      <svg viewBox="0 0 600 320" aria-hidden="true">
+        <path class="zona" d="M278.8 90.8A270 270 0 0 1 321.2 90.8" />
+        <g id="marcas"></g>
+        <text x="66" y="262">baja</text>
+        <text x="534" y="262">alta</text>
+        <line id="aguja" x1="300" y1="360" x2="300" y2="104" />
+        <circle cx="300" cy="360" r="70" />
+      </svg>
+    </div>
+
+    <p id="nota">–</p>
+    <p id="estado" role="status">Tocá Empezar y aceptá el micrófono</p>
+    <p id="detalle">&nbsp;</p>
+
+    <ol id="cuerdas">
+      <li>Mi</li><li>La</li><li>Re</li><li>Sol</li><li>Si</li><li>Mi</li>
+    </ol>
+
+    <button id="empezar">Empezar</button>
+  </main>
+
+  <script src="notas.js"></script>
+  <script src="frecuencia.js"></script>
+  <script src="estado.js"></script>
+  <script src="afinador.js"></script>
+</body>
+</html>
